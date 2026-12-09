@@ -34,7 +34,7 @@ Pictures are drawn with Claude Code's own `Image` element, which uses the kitty 
 | --- | --- |
 | kitty 0.28 or later, Ghostty | Nothing. Claude Code recognizes them. |
 | Another terminal that implements kitty Unicode placeholders | Start Claude Code with `CLAUDE_CODE_FORCE_TERMINAL_IMAGES=1`. |
-| Warp | Not yet: Warp does not implement placeholders ([warpdotdev/warp#6210](https://github.com/warpdotdev/warp/issues/6210)). It works in a Warp built from source with [warpdotdev/warp#16312](https://github.com/warpdotdev/warp/pull/16312) applied and the variable above set. |
+| Warp | Not yet: Warp does not implement placeholders ([warpdotdev/warp#6210](https://github.com/warpdotdev/warp/issues/6210)). It works in a Warp built from [this branch](https://github.com/comdet/warp/tree/warp-2026.11.11-kitty-placeholders/.local-build), which adds [warpdotdev/warp#16312](https://github.com/warpdotdev/warp/pull/16312) and sets Claude Code up by itself, this mod included. |
 | Terminal.app, iTerm2, the VS Code terminal, tmux | Not supported: rows are left alone. |
 
 `CLAUDE_CODE_FORCE_TERMINAL_IMAGES` is an undocumented switch of Claude Code and may change. Do not set it in a terminal without placeholder support: it prints stray characters where the pictures would be.
@@ -51,7 +51,7 @@ Pictures are drawn with Claude Code's own `Image` element, which uses the kitty 
 
 - `claude plugin test .`: 8 tests of the hooks.
 - Real Claude Code (2.1.340), run in a pseudo-terminal that answers as kitty, as Ghostty, as a plain terminal and as a Warp with placeholder support: the kitty graphics commands it sent (which file, how many cells), `ctrl+o`, and clicks in the fullscreen layout.
-- On a real screen: a Warp built from source with placeholder support, on macOS. It has not been looked at in a real kitty or Ghostty window.
+- On a real screen: a Warp built from the branch above, on macOS. It has not been looked at in a real kitty or Ghostty window.
 
 ## Develop
 
