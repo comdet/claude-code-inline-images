@@ -34,7 +34,7 @@ Pictures are drawn with Claude Code's own `Image` element, which uses the kitty 
 | --- | --- |
 | kitty 0.28 or later, Ghostty | Nothing. Claude Code recognizes them. |
 | Another terminal that implements kitty Unicode placeholders | Start Claude Code with `CLAUDE_CODE_FORCE_TERMINAL_IMAGES=1`. |
-| Warp | Not yet: Warp does not implement placeholders ([warpdotdev/warp#6210](https://github.com/warpdotdev/warp/issues/6210)). It works in a Warp built from [this branch](https://github.com/comdet/warp/tree/warp-2026.11.11-kitty-placeholders/.local-build), which adds [warpdotdev/warp#16312](https://github.com/warpdotdev/warp/pull/16312) and sets Claude Code up by itself, this mod included. |
+| Warp | Not yet: Warp does not implement placeholders ([warpdotdev/warp#6210](https://github.com/warpdotdev/warp/issues/6210)). It works in a Warp built from [this branch](https://github.com/comdet/warp/tree/warp-2026.11.11-kitty-placeholders/.local-build), which adds [warpdotdev/warp#16312](https://github.com/warpdotdev/warp/pull/16312) and sets Claude Code up by itself, this mod included. An unofficial build for Apple Silicon Macs is in its [releases](https://github.com/comdet/warp/releases). |
 | Terminal.app, iTerm2, the VS Code terminal, tmux | Not supported: rows are left alone. |
 
 `CLAUDE_CODE_FORCE_TERMINAL_IMAGES` is an undocumented switch of Claude Code and may change. Do not set it in a terminal without placeholder support: it prints stray characters where the pictures would be.
