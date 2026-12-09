@@ -1,0 +1,13 @@
+{
+  "name": "inline-images",
+  "version": "0.2.0",
+  "description": "Draws the pictures Claude sends with SendUserFile, and small previews of the image files it reads, inline in the terminal transcript",
+  "author": {
+    "name": "comdet",
+    "url": "https://github.com/comdet"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/comdet/claude-code-inline-images",
+  "homepage": "https://github.com/comdet/claude-code-inline-images",
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "claude-code-inline-images",
+  "owner": {
+    "name": "comdet"
+  },
+  "metadata": {
+    "description": "Pictures inline in the Claude Code terminal transcript"
+  },
+  "plugins": [
+    {
+      "name": "inline-images",
+      "source": "./",
+      "description": "Draws the pictures Claude sends with SendUserFile, and small previews of the image files it reads, inline in the terminal transcript"
+    }
+  ]
+}
